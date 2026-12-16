@@ -1,14 +1,33 @@
 # Crisp Studio — Free Starter Kit
 
-**Free SVG icons and SaaS UI components from [Crisp Studio](https://crisp-studio.a27685608.workers.dev) — MIT-licensed and ready to paste into any project.**
+**Free SVG icons and SaaS UI components from [Crisp Studio](https://crisp-studio.a27685608.workers.dev/) — MIT-licensed and ready to paste into any project — plus the studio's free tools: the [AI Chat Vault](https://crisp-studio.a27685608.workers.dev/ai-chat-vault/) Chrome extension and the [300-icon live SVG catalog](https://crisp-svg-icons-300.pages.dev/).**
 
 15 line icons from Crisp Studio's 300-icon set and 30 editable SaaS & Mobile UI components, plus the complete light + dark design-token file and an offline gallery. Every file is framework-free SVG on a strict grid — no build step, no attribution required.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
 [![Free SVG icons: 15](https://img.shields.io/badge/Free%20SVG%20icons-15-6366f1?style=for-the-badge)](#free-svg-icons-15)
 [![Free UI components: 30](https://img.shields.io/badge/Free%20UI%20components-30-0ea5e9?style=for-the-badge)](#free-ui-components-30)
-[![300-icon live catalog](https://img.shields.io/badge/Live%20demo-300--icon%20catalog-22d3ee?style=for-the-badge)](https://crisp-svg-icons-300.pages.dev)
+[![AI Chat Vault — free Chrome extension](https://img.shields.io/badge/Chrome%20extension-AI%20Chat%20Vault-4285f4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://crisp-studio.a27685608.workers.dev/ai-chat-vault/)
+[![300-icon live catalog](https://img.shields.io/badge/Live%20demo-300--icon%20catalog-22d3ee?style=for-the-badge)](https://crisp-svg-icons-300.pages.dev/)
 [![All-Access Bundle $29](https://img.shields.io/badge/All--Access%20Bundle-%2429%20%C2%B7%208%20packs-8b5cf6?style=for-the-badge)](https://buy.polar.sh/polar_cl_W7M253sSyfA5kXAizPZqppqkE8uy84Ubs86nM4JS3C7)
+
+## Free tools & live demos
+
+| Free tool | What it does | Link |
+|---|---|---|
+| **AI Chat Vault** — free Chrome extension | Save the ChatGPT, Claude or Gemini conversation you have open into your own browser, search everything you saved in one box, and export Markdown, JSON or PDF. Free core, no account, no server. | [Landing page](https://crisp-studio.a27685608.workers.dev/ai-chat-vault/) · [Chrome Web Store](https://chromewebstore.google.com/detail/ai-chat-vault/gbcnkembjeagdimibonhlbebeaggnebo) |
+| **Crisp UI SVG Icons — 300-icon live catalog** | Search, filter, resize and recolour all 300 line SVG icons; click any icon to copy it as SVG, React (JSX), Vue or HTML. No sign-up. | <https://crisp-svg-icons-300.pages.dev/> |
+| **CrispChart Studio** | Turn CSV data into charts and infographics in your browser — free, with an optional $7 Pro licence. | <https://crisp-chart.a27685608.workers.dev> |
+| **Crisp Studio Hub** | Every Crisp Studio product, API and bundle in one place. | <https://crisp-studio.a27685608.workers.dev/> |
+
+## AI Chat Vault — free Chrome extension
+
+[**AI Chat Vault**](https://crisp-studio.a27685608.workers.dev/ai-chat-vault/) saves the ChatGPT, Claude or Gemini conversation you have open into your browser's local storage (IndexedDB), searches everything you saved in one box, and exports it as Markdown, JSON or PDF.
+
+- **Landing page:** <https://crisp-studio.a27685608.workers.dev/ai-chat-vault/>
+- **Install from the Chrome Web Store:** <https://chromewebstore.google.com/detail/ai-chat-vault/gbcnkembjeagdimibonhlbebeaggnebo>
+- **Price:** free core — unlimited saving, search and Markdown/JSON/PDF export. Pro is a one-time $9.99 purchase that adds Notion export (up to 2 devices).
+- **Privacy:** no account, no server, no analytics. The tab is read only when you press Save; everything stays in your Chrome profile.
 
 ![Crisp Studio Free Starter Kit preview](assets/preview.png)
 
@@ -22,14 +41,6 @@
 | [`preview/ui-kit/tokens.css`](preview/ui-kit/tokens.css) | The same colours, radii and spacing as CSS custom properties (auto dark mode) | — |
 | [`preview/ui-kit/components.json`](preview/ui-kit/components.json) | Component manifest: size, auto-layout padding, gap, radius and fill token per file | 30 |
 | [`preview/index.html`](preview/index.html) | Offline preview gallery — open it in any browser to see every free sample | — |
-
-## Live demos
-
-| Demo | What you can try | Link |
-|---|---|---|
-| **Crisp UI SVG Icons — 300-icon catalog** | Search, filter, resize and recolour all 300 line & solid icons; click any icon to copy its SVG | <https://crisp-svg-icons-300.pages.dev> |
-| **CrispChart Studio** | Turn CSV data into charts and infographics in your browser — free, with an optional $7 Pro licence | <https://crisp-chart.a27685608.workers.dev> |
-| **Crisp Studio Hub** | Every Crisp Studio product, API and bundle in one place | <https://crisp-studio.a27685608.workers.dev> |
 
 ## Quick start
 
@@ -145,7 +156,7 @@ Everything Crisp Studio publishes: **18 products** (UI kits, templates, tools, s
 
 | # | Product | Platform | Price | What it is |
 |---|---|---|---|---|
-| 1 | **[AI Chat Vault v2.0.0](https://chromewebstore.google.com/detail/ai-chat-vault/gbcnkembjeagdimibonhlbebeaggnebo)** · [Buy Pro — $9.99](https://buy.polar.sh/polar_cl_01Yjns0CcCp0Z1JzDXh5kjxvV7SJtCyebfZ5t3jWe12) | Chrome Web Store | $9.99 · Pro licence | Saves your ChatGPT, Claude and Gemini conversations as Markdown, PDF or Notion pages. Version 2.0.0 is live in the Chrome Web Store. |
+| 1 | **[AI Chat Vault v2.0.0](https://chromewebstore.google.com/detail/ai-chat-vault/gbcnkembjeagdimibonhlbebeaggnebo)** · [Landing page](https://crisp-studio.a27685608.workers.dev/ai-chat-vault/) · [Buy Pro — $9.99](https://buy.polar.sh/polar_cl_01Yjns0CcCp0Z1JzDXh5kjxvV7SJtCyebfZ5t3jWe12) | Chrome Web Store | $9.99 · Pro licence | Saves your ChatGPT, Claude and Gemini conversations locally as Markdown, JSON, PDF or Notion pages. Version 2.0.0 is live in the Chrome Web Store. |
 | 2 | **[AI Builder's Cursor & Claude Code Pro Toolkit](https://calmguide.itch.io/ai-builder-cursor-claude-mcp-toolkit)** | itch.io | $12 · one-time | Three MCP servers, six Cursor rules, four Claude Code commands and a CLAUDE.md template — the setup a solo builder needs on day one. |
 | 3 | **[WebClip MD](https://buy.polar.sh/polar_cl_22pc89Z66mFvHHjTSaXreJwE7EiubFBpGZUQ73iswfa)** · [Visit site](https://webclip-md.pages.dev) | Web | $7.99 · lifetime | Turns any page or a selection into clean Markdown. The Pro lifetime licence is on sale now; the Chrome Web Store listing is in review. |
 | 4 | **[DevToolkit Hub](https://devtoolkit-hub.pages.dev)** | Free tool | Free · browser only | Five developer tools that run entirely in your browser: JSON formatter, colour and contrast checker, regex tester, encoder/JWT decoder and CSS generators. |
@@ -208,8 +219,9 @@ Everything Crisp Studio publishes: **18 products** (UI kits, templates, tools, s
 
 Crisp Studio is an independent digital studio building sharp UI kits, developer toolkits, spreadsheets, stream packs and data APIs — and sharing a free slice of them here.
 
-- Hub: <https://crisp-studio.a27685608.workers.dev>
-- 300-icon live catalog: <https://crisp-svg-icons-300.pages.dev>
+- AI Chat Vault (free Chrome extension): <https://crisp-studio.a27685608.workers.dev/ai-chat-vault/> · [Chrome Web Store](https://chromewebstore.google.com/detail/ai-chat-vault/gbcnkembjeagdimibonhlbebeaggnebo)
+- Hub: <https://crisp-studio.a27685608.workers.dev/>
+- 300-icon live catalog: <https://crisp-svg-icons-300.pages.dev/>
 - CrispChart Studio: <https://crisp-chart.a27685608.workers.dev>
 - Storefront: <https://calmguide.itch.io>
 - Contact: a27685608@gmail.com
